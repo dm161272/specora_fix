@@ -1,0 +1,14 @@
+.web
+*.db
+assets/external/
+.states
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+.web/
+.states/
+*.py[cod]
+created_projects/*
+!created_projects/.gitkeep
+\n# Local secrets and generated/runtime artifacts\n.env\n.env.*.local\n__pycache__/\n.pytest_cache/\n.ruff_cache/\n.venv/\ncreated_projects/*\n!created_projects/.gitkeep\n
